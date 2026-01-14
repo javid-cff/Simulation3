@@ -1,0 +1,600 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\viewmodels\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\viewmodels\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\viewmodels\\accountviewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\viewmodels\\accountviewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\viewmodels\\accountviewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\viewmodels\\accountviewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\viewmodels\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\viewmodels\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\viewmodels\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\viewmodels\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\viewmodels\\getvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\viewmodels\\getvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\position\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\position\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\viewmodels\\positionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\viewmodels\\positionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\configurations\\positionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\configurations\\positionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\employee\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\employee\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Migrations\\20260114054314_AddPositionsAndEmployeesTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MosaicMVC\\Migrations\\20260114054314_AddPositionsAndEmployeesTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\contexts\\mocaicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\contexts\\mocaicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\mosaicmvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\mosaicmvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|c:\\users\\student\\desktop\\simulation3\\mosaicmvc\\mosaicmvc\\mosaicmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3D4516A1-BE89-47BC-855C-7857AD93FE0E}|MosaicMVC\\MosaicMVC.csproj|solutionrelative:mosaicmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\AccountViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\ViewModels\\AccountViewModels\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\AccountViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "MosaicMVC\\ViewModels\\AccountViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:05:44.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\AccountViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\ViewModels\\AccountViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\AccountViewModels\\LoginVM.cs",
+              "RelativeToolTip": "MosaicMVC\\ViewModels\\AccountViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:05:19.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\UpdateVM.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\ViewModels\\UpdateVM.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\UpdateVM.cs",
+              "RelativeToolTip": "MosaicMVC\\ViewModels\\UpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:55:29.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\CreateVM.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\ViewModels\\CreateVM.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\CreateVM.cs",
+              "RelativeToolTip": "MosaicMVC\\ViewModels\\CreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:55:15.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetVM.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\GetVM.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\ViewModels\\GetVM.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\GetVM.cs",
+              "RelativeToolTip": "MosaicMVC\\ViewModels\\GetVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:54:55.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\Position\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T07:25:10.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T07:24:44.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T07:24:25.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAowCgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:05:28.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeVM.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\EmployeeVM.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\ViewModels\\EmployeeVM.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\EmployeeVM.cs",
+              "RelativeToolTip": "MosaicMVC\\ViewModels\\EmployeeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:07:17.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PositionVM.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\PositionVM.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\ViewModels\\PositionVM.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\ViewModels\\PositionVM.cs",
+              "RelativeToolTip": "MosaicMVC\\ViewModels\\PositionVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:07:00.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T07:24:13.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PositionController.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:44:09.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T07:25:25.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAUwNYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T04:37:06.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Models\\Position.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Models\\Position.cs",
+              "RelativeToolTip": "MosaicMVC\\Models\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:48:07.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T04:37:42.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PositionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Configurations\\PositionConfiguration.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Configurations\\PositionConfiguration.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Configurations\\PositionConfiguration.cs",
+              "RelativeToolTip": "MosaicMVC\\Configurations\\PositionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:01:50.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Configurations\\EmployeeConfiguration.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeToolTip": "MosaicMVC\\Configurations\\EmployeeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:53:31.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\Employee\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T07:23:51.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260114054314_AddPositionsAndEmployeesTable.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Migrations\\20260114054314_AddPositionsAndEmployeesTable.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Migrations\\20260114054314_AddPositionsAndEmployeesTable.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Migrations\\20260114054314_AddPositionsAndEmployeesTable.cs",
+              "RelativeToolTip": "MosaicMVC\\Migrations\\20260114054314_AddPositionsAndEmployeesTable.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:43:15.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "MosaicMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\appsettings.json",
+              "RelativeToolTip": "MosaicMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-14T05:28:53.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MocaicDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Contexts\\MocaicDbContext.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Contexts\\MocaicDbContext.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Contexts\\MocaicDbContext.cs",
+              "RelativeToolTip": "MosaicMVC\\Contexts\\MocaicDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T05:27:25.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Models\\Employee.cs",
+              "RelativeToolTip": "MosaicMVC\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:47:49.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Program.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Program.cs",
+              "RelativeToolTip": "MosaicMVC\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA8AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:35:06.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "MosaicMVC\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:46:58.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MosaicMVC",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\MosaicMVC.csproj",
+              "RelativeDocumentMoniker": "MosaicMVC\\MosaicMVC.csproj",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\MosaicMVC.csproj",
+              "RelativeToolTip": "MosaicMVC\\MosaicMVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-14T04:46:14.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T04:37:29.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAOgCAAAAAAAAAAAowBUDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T04:36:27.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "MosaicMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "MosaicMVC\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T04:36:20.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAE8CAAAAAAAAAAAowH8CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T04:31:58.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MosaicMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Simulation3\\MosaicMVC\\MosaicMVC\\MosaicMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MosaicMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswI4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T04:30:11.642Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
